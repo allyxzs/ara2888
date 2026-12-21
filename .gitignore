@@ -1,0 +1,26 @@
+# Local-first genealogy and chronology data — never commit private records
+*.ged
+*.gedcom
+family-data/
+private/
+backups/
+timelines/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / tooling (tests run with plain node, no dependencies)
+node_modules/
+npm-debug.log*
+coverage/
+
+# Build and temp output
+dist/
+_site/
+*.tmp
+*.log
